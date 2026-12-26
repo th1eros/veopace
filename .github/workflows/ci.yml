@@ -1,4 +1,4 @@
-name: VEOPACE - CI/CD Pipeline
+name: VOHUP - CI/CD Pipeline
 
 on:
   push:
@@ -27,17 +27,17 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Restore dependencies
-        run: dotnet restore VEOPACE.sln
+        run: dotnet restore VOHUP.sln
 
       - name: Build solution
-        run: dotnet build VEOPACE.sln --configuration Release --no-restore
+        run: dotnet build VOHUP.sln --configuration Release --no-restore
 
       - name: Run tests
-        run: dotnet test VEOPACE.sln --configuration Release --no-build --no-restore --verbosity normal
+        run: dotnet test VOHUP.sln --configuration Release --no-build --no-restore --verbosity normal
         env:
-          JwtSettings__Secret: VEOPACE-Test-Only-Secret-Key-2026-At-Least-32-Characters
-          JwtSettings__Issuer: VEOPACE
-          JwtSettings__Audience: VEOPACE
+          JwtSettings__Secret: VOHUP-Test-Only-Secret-Key-2026-At-Least-32-Characters
+          JwtSettings__Issuer: VOHUP
+          JwtSettings__Audience: VOHUP
 
   frontend:
     name: Frontend - Build
@@ -45,7 +45,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: frontend/veopace-web
+        working-directory: frontend/vohup-web
 
     steps:
       - name: Checkout code
