@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VOHUP.Domain", "VOHUP.Domain\VOHUP.Domain.csproj", "{334BB416-5356-4F0F-8F33-FBFCB2FD2687}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VOHUP.Application", "VOHUP.Application\VOHUP.Application.csproj", "{7669FD1B-9B3A-4F4C-959A-C80E9DDAB498}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VOHUP.Infrastructure", "VOHUP.Infrastructure\VOHUP.Infrastructure.csproj", "{E263CC10-B96F-48E9-81C0-E9A7CEECF142}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VOHUP.Api", "VOHUP.Api\VOHUP.Api.csproj", "{A375D6A4-6407-4E1E-A1D4-ACD5615FED37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VOHUP.Application.Tests", "VOHUP.Application.Tests\VOHUP.Application.Tests.csproj", "{9059CEA8-169F-4858-9A7E-99936B2ECB82}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VOHUP.Api.Tests", "VOHUP.Api.Tests\VOHUP.Api.Tests.csproj", "{8986B1A5-0157-492B-98CA-35A1C5BDFD6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VOHUP.Infrastructure.Tests", "VOHUP.Infrastructure.Tests\VOHUP.Infrastructure.Tests.csproj", "{498FC0BE-E759-4625-BF81-B036E25B4CD3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{334BB416-5356-4F0F-8F33-FBFCB2FD2687}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{334BB416-5356-4F0F-8F33-FBFCB2FD2687}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{334BB416-5356-4F0F-8F33-FBFCB2FD2687}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{334BB416-5356-4F0F-8F33-FBFCB2FD2687}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7669FD1B-9B3A-4F4C-959A-C80E9DDAB498}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7669FD1B-9B3A-4F4C-959A-C80E9DDAB498}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7669FD1B-9B3A-4F4C-959A-C80E9DDAB498}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7669FD1B-9B3A-4F4C-959A-C80E9DDAB498}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E263CC10-B96F-48E9-81C0-E9A7CEECF142}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E263CC10-B96F-48E9-81C0-E9A7CEECF142}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E263CC10-B96F-48E9-81C0-E9A7CEECF142}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E263CC10-B96F-48E9-81C0-E9A7CEECF142}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A375D6A4-6407-4E1E-A1D4-ACD5615FED37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A375D6A4-6407-4E1E-A1D4-ACD5615FED37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A375D6A4-6407-4E1E-A1D4-ACD5615FED37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A375D6A4-6407-4E1E-A1D4-ACD5615FED37}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9059CEA8-169F-4858-9A7E-99936B2ECB82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9059CEA8-169F-4858-9A7E-99936B2ECB82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9059CEA8-169F-4858-9A7E-99936B2ECB82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9059CEA8-169F-4858-9A7E-99936B2ECB82}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8986B1A5-0157-492B-98CA-35A1C5BDFD6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8986B1A5-0157-492B-98CA-35A1C5BDFD6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8986B1A5-0157-492B-98CA-35A1C5BDFD6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8986B1A5-0157-492B-98CA-35A1C5BDFD6D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{498FC0BE-E759-4625-BF81-B036E25B4CD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{498FC0BE-E759-4625-BF81-B036E25B4CD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{498FC0BE-E759-4625-BF81-B036E25B4CD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{498FC0BE-E759-4625-BF81-B036E25B4CD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
